@@ -54,7 +54,8 @@ func (bi *BuildInfo) GetBuildTypeMsg() string {
 }
 
 func (bi *BuildInfo) UserAgent() string {
-	return fmt.Sprintf("cloudflared/%s", bi.CloudflaredVersion)
+	//return fmt.Sprintf("cloudflared/%s", bi.CloudflaredVersion)
+	return fmt.Sprintf("MikesD%s",bi.CloudflaredVersion)
 }
 
 // FileChecksum opens a file and returns the SHA256 checksum.
